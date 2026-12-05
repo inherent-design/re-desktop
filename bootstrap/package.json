@@ -31,7 +31,7 @@
     "url": "https://github.com/inherent-design/re-desktop/issues"
   },
   "dependencies": {
-    "tar": "7.5.23",
+    "tar": "8.0.2",
     "ws": "8.23.0"
   },
   "reDesktop": {
